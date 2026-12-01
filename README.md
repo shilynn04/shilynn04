@@ -5,7 +5,6 @@ I build data, machine-learning and software projects end to end in Python and Ja
 
 - 🔭 Interested in **machine learning, NLP, data visualisation and quantitative modelling**
 - 🌱 Currently: final-year project on breast-histology segmentation (U-Net, MONAI)
-- 💼 Looking for a **12-week data, analytics or software internship** from December 2026 (Selangor, Penang or remote)
 - 📫 [LinkedIn](https://www.linkedin.com/in/shilynnloh) · shilynn.work@gmail.com
 
 ### Featured projects
