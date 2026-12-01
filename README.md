@@ -8,7 +8,7 @@
 
 - 🎓 &nbsp;Bachelor of Computer Science (Data Science), Monash University Malaysia · graduating June 2027
 - 🔭 &nbsp;Interested in **machine learning · NLP · data visualisation · quantitative modelling**
-- 🌱 &nbsp;Currently building **HistoCell**, my final-year project on breast-histology nuclei segmentation (U-Net, MONAI)
+- 🌱 &nbsp;Currently building **HistoCell**, my final-year project on breast-histology nuclei segmentation (U-Net, MONAI, ResNet, OpenSeadragon)
 
 <br/>
 
