@@ -14,7 +14,7 @@
 <br/>
 
 <!-- ===== COMPETITIONS ===== -->
-## 🏁 Competitions & Hackathons
+## 🏆 Competitions & Hackathons
 
 | Competition | Project | Result |
 | :--- | :--- | :--- |
