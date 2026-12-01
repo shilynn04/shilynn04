@@ -6,10 +6,9 @@
   <a href="mailto:shilynn.work@gmail.com"><img src="https://img.shields.io/badge/Email-shilynn.work%40gmail.com-1e3e89?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-- 🎓 &nbsp;Bachelor of Computer Science (Data Science), Monash University Malaysia · CGPA 3.61 · graduating June 2027
+- 🎓 &nbsp;Bachelor of Computer Science (Data Science), Monash University Malaysia · graduating June 2027
 - 🔭 &nbsp;Interested in **machine learning · NLP · data visualisation · quantitative modelling**
 - 🌱 &nbsp;Currently building **HistoCell**, my final-year project on breast-histology nuclei segmentation (U-Net, MONAI)
-- 💼 &nbsp;Looking for a **12-week data, analytics or software internship** from December 2026 (Selangor, Penang or remote)
 
 <br/>
 
@@ -169,7 +168,7 @@
 </tr>
 </table>
 
-<sub>Coursework repositories stay private under Monash academic-integrity rules. I'm happy to walk through them in an interview.</sub>
+<sub>Coursework repositories stay private under Monash academic-integrity rules. I'm happy to walk through them in a video conference.</sub>
 
 <br/>
 
