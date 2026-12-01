@@ -27,9 +27,7 @@
 <br/>
 
 <!-- ===== TECH STACK ===== -->
-## 🧰 Toolbox
-
-<sub><i>Click any logo or tag to visit its official site.</i></sub>
+## 🛠️ Tech Stack
 
 <table>
 <tr>
@@ -89,7 +87,7 @@
 <br/>
 
 <!-- ===== FEATURED PROJECTS ===== -->
-## 🔬 Selected Work
+## 🚀 Featured Projects
 
 <table>
 <tr>
