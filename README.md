@@ -93,7 +93,7 @@
 <tr>
 <td width="42%">
 <a href="https://github.com/shilynn04/ADB-Quantum-Innovation-Challenge-Prototype">
-<img src="https://raw.githubusercontent.com/shilynn04/ADB-Quantum-Innovation-Challenge-Prototype/main/results/error_vs_budget.png" width="100%" alt="Estimation error against sample budget" />
+<img src="https://raw.githubusercontent.com/shilynn04/ADB-Quantum-Innovation-Challenge-Prototype/main/submission/deck/assets/rare_tail.png" width="100%" alt="Relative error on the rare joint-tail event: quantum amplitude estimation vs classical methods" />
 </a>
 </td>
 <td width="58%">
