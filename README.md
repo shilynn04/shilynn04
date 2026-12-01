@@ -1,5 +1,5 @@
-<h1 align="center">Shi Lynn</h1>
-<h3 align="center">Final-year Data Science student at Monash University Malaysia</h3>
+<h1 align="center">Shi Lynn 👩🏻</h1>
+<h3 align="center">Final-year CS (Data Science) student at Monash University Malaysia</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shilynnloh"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
