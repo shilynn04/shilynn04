@@ -178,5 +178,5 @@
 <br/>
 
 <div align="center">
-  <sub>Thanks for visiting! 🌱</sub>
+  <sub>Thanks for staying! 🌱</sub>
 </div>
