@@ -115,7 +115,7 @@
 <td width="58%">
 
 ### 🍳 WhatsLeft
-**UNIHACK 2026 (Australia-wide student hackathon).** iOS app that helps students cook with what is already in their pantry. Scans groceries with a **custom Core ML classifier** (81 supermarket categories, 5,125 images, 76% validation accuracy, manual fallback below 60% confidence), suggests recipes through TheMealDB API, and moves purchased items from the grocery list into the pantry.
+**UNIHACK 2026 (Australia-wide student hackathon).** iOS app that helps students cook with what is already in their pantry. Scans groceries with a **custom Core ML classifier** (81 supermarket categories, 5,125 images, 76% validation accuracy, manual fallback below 60% confidence), suggests recipes through TheMealDB API, and lets users star recipes they want to make so any missing ingredients are added to their grocery list automatically. Checking off a purchased item moves it straight into the pantry.
 
 **My part:** trained and tested the image classifier · recipe API integration · recipe-suggestion and detail screens.
 
