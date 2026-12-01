@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Shi Lynn</h1>
+<h1 align="center">Shi Lynn</h1>
 <h3 align="center">Final-year Data Science student at Monash University Malaysia</h3>
 
 <p align="center">
@@ -162,7 +162,7 @@
 <td colspan="2">
 
 ### 🥜 Shell Shock: How Australia Became a Nut Superpower
-**FIT3179 Data Visualisation, individual project.** A scrolling data story with **12 Vega-Lite charts** (choropleth, origin–destination flow map, dumbbell, slope, bump and waffle charts) on Australian nut production and exports.
+**Individual project.** A scrolling data story with **12 Vega-Lite charts** (choropleth, origin–destination flow map, dumbbell, slope, bump and waffle charts) on Australian nut production and exports.
 
 `Vega-Lite` `JavaScript` `HTML/CSS` `GeoJSON`
 
