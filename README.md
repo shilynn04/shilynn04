@@ -101,7 +101,7 @@
 ### ⚛️ Quantum Joint-Loss Prototype
 **ADB Quantum Innovation Challenge 2026.** Models joint losses on a disaster-relief bond and simulates **quantum amplitude estimation** against Monte Carlo, Sobol, stratified and importance-sampling baselines. The team's final estimator reached **1.3–1.8% error** on a ~3-in-100,000 joint-tail event, versus 7.2–14.9% for the best classical method (ideal-circuit simulation).
 
-**🙋‍♀️ My part:** exact reference model (matches all 25 values in the brief's table) · classical baselines · first amplitude-estimation simulation · benchmark harness · final submission.
+**My part:** exact reference model (matches all 25 values in the brief's table) · classical baselines · first amplitude-estimation simulation · benchmark harness · final submission.
 
 `Python` `NumPy` `SciPy`
 
@@ -117,7 +117,7 @@
 ### 🍳 WhatsLeft
 **UNIHACK 2026 (Australia-wide student hackathon).** iOS app that helps students cook with what is already in their pantry. Scans groceries with a **custom Core ML classifier** (81 supermarket categories, 5,125 images, 76% validation accuracy, manual fallback below 60% confidence), suggests recipes through TheMealDB API, and moves purchased items from the grocery list into the pantry.
 
-**🙋‍♀️ My part:** trained and tested the image classifier with a teammate · recipe API integration · recipe-suggestion and detail screens.
+**My part:** trained and tested the image classifier · recipe API integration · recipe-suggestion and detail screens.
 
 `SwiftUI` `Core ML` `Create ML` `Vision` `Combine` `REST API`
 
@@ -147,7 +147,7 @@
 ### 🚢 CargoCheck
 **Averis x Monash Hackathon 2026.** Reads a shipping team's inbox, sorts every email and checks each draft **Bill of Lading** against its shipping instruction field by field, sending unclear cases to a person with the evidence. **100%** on the organisers' 520-email evaluation set: 46/46 discrepancies caught, no false alarms.
 
-**🙋‍♀️ My part:** end-to-end testing · defect reports · demo video.
+**My part:** end-to-end testing · defect reports · demo video.
 
 `Python` `Amazon Bedrock` `Streamlit` `pdfplumber` `Docker`
 
