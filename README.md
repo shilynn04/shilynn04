@@ -9,7 +9,7 @@
 
 - 🎓 &nbsp;Bachelor of Computer Science (Data Science), Monash University Malaysia · graduating June 2027
 - 🔭 &nbsp;Interested in **machine learning · NLP · data visualisation · quantitative modelling**
-- 🌱 &nbsp;Currently building **HistoCell**, my final-year project on breast-histology nuclei segmentation (U-Net, MONAI, ResNet, OpenSeadragon)
+- 🌱 &nbsp;Currently building **HistoCell**, my final-year project: a web app that segments nuclei and classifies tissue in breast-histology whole-slide images (OpenSlide → MONAI U-Net → ResNet → OpenSeadragon)
 
 <br/>
 
@@ -19,7 +19,7 @@
 | Competition | Project | Result |
 | :--- | :--- | :--- |
 | ⚛️ **ADB Quantum Innovation Challenge 2026** | Quantum joint-loss prototype for disaster-risk financing | **Phase 1 submitted** · team's estimator hit 1.3–1.8% error vs 7.2–14.9% for the best classical method |
-| 💳 **FYLeaderS Fintech Ideathon 2026** | TEPAT: reconciliation and lender-evidence platform for Malaysian SMEs | **Finalist** · pitched the full business case in the final round |
+| 💳 **FYLeaderS Fintech Ideathon 2026** | TEPAT: reconciliation and lender-evidence platform for Malaysian SMEs | **Top 6 finalist** · pitched the full business case in the final round |
 | 🍳 **UNIHACK 2026** (Australia-wide) | WhatsLeft: iOS pantry and recipe app | **Participant** · shipped a working app in 48 hours with a 76%-accurate on-device classifier |
 | 🚢 **Averis x Monash Hackathon 2026** | CargoCheck: AI shipping-document checker | **Participant** · 100% on the organisers' 520-email evaluation set, with no false alarms |
 | 💄 **L'Oréal x Monash Datathon 2025** | CommentIQ: NLP pipeline for YouTube beauty comments | **Participant** · delivered an end-to-end NLP pipeline and dashboard prototype |
